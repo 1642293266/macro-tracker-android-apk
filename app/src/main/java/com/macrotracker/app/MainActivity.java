@@ -112,7 +112,7 @@ public class MainActivity extends Activity {
                             + "button{background:#10b981;color:#fff;border:none;border-radius:10px;padding:12px 26px;font-size:15px;font-weight:700;}</style></head>"
                             + "<body><div class='card'><h2>页面加载超时</h2>"
                             + "<p>当前网络访问 GitHub Pages 较慢，请检查网络后重试。</p>"
-                            + "<button onclick="location.href='" + TARGET_URL + "'">点击重试</button>"
++ "<a href='" + TARGET_URL + "' style='display:inline-block;background:#10b981;color:#fff;text-decoration:none;border-radius:10px;padding:12px 26px;font-size:15px;font-weight:700;'>点击重试</a>"
                             + "</div></body></html>";
                     view.loadDataWithBaseURL(null, retryHtml, "text/html", "UTF-8", null);
                 }
